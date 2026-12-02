@@ -2,8 +2,7 @@
 
 More themes for [PodBox](https://github.com/anthonyfletcher/podbox), the
 firmware for the iPod Video and iPod Classic. They are not part of PodBox's
-releases: Scrim ships with the firmware, and Themify 2 and iClassic Square are
-on its [Themes release](https://github.com/anthonyfletcher/podbox/releases/tag/Themes).
+releases: Scrim and iClassic ship with the firmware.
 
 ## Installing
 
@@ -31,9 +30,15 @@ Based on BONES by Chuck Lardo. [More](bony/README.md)
 
 By James Stevenson. [More](jive/README.md)
 
+## Themify 2
+
+<img src="themify_2/ss_2.png"/>
+
+By Evan Kenny aka [Dook](https://d00k.net/). [More](themify_2/README.md)
+
 ## Licences
 
-Obsede' 2 and Jive are licensed under
+Obsede' 2, Jive and Themify 2 are licensed under
 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en), Bony
 under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en).
 The fonts each theme carries sit beside their licence texts in its
