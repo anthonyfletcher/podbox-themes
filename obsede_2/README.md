@@ -28,8 +28,8 @@ Modified to support dynamic colours, album/artist art and the Noto Sans font.
 
 ## Installation
 
-Download this repository (**Code > Download ZIP** on its front page) and unzip it.
+Download `obsede_2.zip` from the [latest release](https://github.com/anthonyfletcher/podbox-themes/releases/latest) and unzip it.
 
-Copy the `obsede_2/.rockbox` folder to the root of your iPod drive.  
+Copy the `.rockbox` folder inside to the root of your iPod drive.
 
 Select `Settings > Appearance > Load Theme` and then `obsede_2` from the list

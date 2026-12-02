@@ -1,15 +1,18 @@
 # PodBox themes
 
-More themes for [PodBox](https://github.com/anthonyfletcher/podbox), the
-firmware for the iPod Video and iPod Classic. They are not part of PodBox's
-releases: Scrim and iClassic ship with the firmware.
+More themes for [PodBox](https://github.com/anthonyfletcher/podbox) on the
+iPod Video and iPod Classic. They are drawn for their 320x240 screen, so they
+do not fit the iPod 4G. Scrim and iClassic are not here: they ship with the
+firmware.
 
 ## Installing
 
-1. Download this repository: **Code > Download ZIP**, then unzip it.
-2. Copy a theme's `.rockbox` folder (for example `jive/.rockbox`) to the root
-   of the iPod, the same way you installed PodBox. Each carries the fonts it
-   needs, so they can be installed in any order and on their own.
+1. Download a theme's zip from the
+   [latest release](https://github.com/anthonyfletcher/podbox-themes/releases/latest),
+   or `all-themes.zip` for every theme at once, and unzip it.
+2. Copy the `.rockbox` folder inside to the root of the iPod, the same way you
+   installed PodBox. Each theme carries the fonts it needs, so they can be
+   installed in any order and on their own.
 3. On the iPod, choose `Settings > Appearance > Load Theme` and pick the theme.
 
 ## Obsede' 2

@@ -1,0 +1,31 @@
+name: Release
+
+# Every push to main that changes a theme rebuilds the zips and replaces the
+# "latest" release. Run it by hand from the Actions tab after any other change.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*/.rockbox/**'
+      - 'tools/**'
+      - '.github/workflows/release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pack
+        run: sh tools/pack.sh dist
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: sh tools/publish.sh dist
